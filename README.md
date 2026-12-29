@@ -1,5 +1,23 @@
 # Library of Alexandria
 
+**English** | [Italiano](README.it.md)
+
+## About this repository
+
+This is a fork of [foi-oss/library-of-alexandria](https://github.com/foi-oss/library-of-alexandria), a small collection of lists of computer science resources put together for students. The original README names Samuel Picek and Tonimir Kisasondi as maintainers; the history has 7 commits, all of 2013 (the last on 2013-10-16), and the fork adds nothing of its own apart from this section. There is no license file.
+
+The original README lists five sources (pycrumbs, free-programming-books, Stack Overflow lists, wikibooks, opencourseware). The repository actually contains three lists, each a copy made in 2013 of material collected elsewhere:
+
+| File | Content |
+| --- | --- |
+| `free-programming-books.md` | A copy of the free programming books list as it was in 2013: 907 lines, about 560 links including its index, grouped by topic and by programming language |
+| `python.md` | A list of articles and tutorials on Python: about 280 links, from beginner material to decorators, generators, testing, packaging, web frameworks (Flask, Django, Bottle, Tornado, Web2Py), scraping and GUI programming |
+| `opencourseware.md` | Three links: MIT OCW, Coursera and Udacity |
+
+There are no files for the Stack Overflow lists or for wikibooks; the Todo section of the original README shows that the collection was left unfinished.
+
+---
+
 This is a meta-collection of very interesting computer science resources, assembled for the needs of student's and everyone else who is interested in CS. The collection consist's of many other collections which are accessible on the web and those are:
 
 * pycrumbs
